@@ -1,4 +1,4 @@
-# Hindi Movie Recommendation System
+# Movie Recommendation System
 
 This is a simple frontend project built with:
 
@@ -10,19 +10,20 @@ This is a simple frontend project built with:
 
 The app asks the user:
 
-1. Which type of movie they want, such as `Romantic`, `Action`, `Suspense`, or `Horror`
-2. Which period they want:
+1. Which language they want, such as `Hindi`, `Tamil`, `Telugu`, or `English`
+2. Which type of movie they want, such as `Romantic`, `Action`, `Suspense`, or `Horror`
+3. Which period they want:
    - `New`
    - `Old`
    - `2020-2026`
    - `2010-2020`
-3. Which rating they want:
+4. Which rating they want:
    - `8+`
    - `7-7.9`
    - `6-6.9`
    - `Below 6`
 
-After the user clicks all three options, the app shows Hindi movie recommendations.
+After the user clicks all four options, the app shows movie recommendations in the selected language.
 
 ## Files
 
